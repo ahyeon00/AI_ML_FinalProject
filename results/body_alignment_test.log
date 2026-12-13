@@ -1,0 +1,19 @@
+test_front_forward.npz | 정답 forward | 예측 rest
+test_oblique_forward.npz | 정답 forward | 예측 forward
+test_side_forward.npz | 정답 forward | 예측 forward
+test_front_rest.npz | 정답 rest | 예측 stretch
+test_oblique_rest.npz | 정답 rest | 예측 forward
+test_side_rest.npz | 정답 rest | 예측 forward
+test_front_stretch.npz | 정답 stretch | 예측 stretch
+test_oblique_stretch.npz | 정답 stretch | 예측 stretch
+test_side_stretch.npz | 정답 stretch | 예측 stretch
+test_front_upright.npz | 정답 upright | 예측 upright
+test_oblique_upright.npz | 정답 upright | 예측 stretch
+test_side_upright.npz | 정답 upright | 예측 stretch
+
+영상 단위 정확도: 6/12 (50.0%)
+행=실제, 열=예측: ['forward', 'rest', 'stretch', 'upright']
+[[2 1 0 0]
+ [2 0 1 0]
+ [0 0 3 0]
+ [0 0 2 1]]

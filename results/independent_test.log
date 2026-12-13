@@ -1,0 +1,23 @@
+forward: 3편
+rest: 3편
+stretch: 3편
+upright: 3편
+test_front_forward.npz | 정답 forward | 예측 upright | 11구간
+test_oblique_forward.npz | 정답 forward | 예측 upright | 11구간
+test_side_forward.npz | 정답 forward | 예측 rest | 13구간
+test_front_rest.npz | 정답 rest | 예측 upright | 14구간
+test_oblique_rest.npz | 정답 rest | 예측 rest | 12구간
+test_side_rest.npz | 정답 rest | 예측 rest | 16구간
+test_front_stretch.npz | 정답 stretch | 예측 stretch | 14구간
+test_oblique_stretch.npz | 정답 stretch | 예측 stretch | 6구간
+test_side_stretch.npz | 정답 stretch | 예측 stretch | 13구간
+test_front_upright.npz | 정답 upright | 예측 upright | 10구간
+test_oblique_upright.npz | 정답 upright | 예측 upright | 11구간
+test_side_upright.npz | 정답 upright | 예측 rest | 11구간
+
+독립 테스트 영상 정확도: 7/12 (58.3%)
+행 = 실제 자세, 열 = 예측 자세: ['forward', 'rest', 'stretch', 'upright']
+[[0 1 0 2]
+ [0 2 0 1]
+ [0 0 3 0]
+ [0 1 0 2]]

@@ -1,0 +1,11 @@
+numpy==2.0.1; sys_platform != "win32"
+numpy==1.26.4; sys_platform == "win32"
+pandas==2.3.3
+torch==2.8.0
+viser==1.1.1
+opencv-contrib-python==5.0.0.93; sys_platform != "win32"
+opencv-contrib-python==4.11.0.86; sys_platform == "win32"
+mediapipe==0.10.14; sys_platform != "win32"
+mediapipe==0.10.21; sys_platform == "win32"
+pytubefix==11.2.1
+tqdm==4.70.1
